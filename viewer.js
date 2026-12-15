@@ -1,0 +1,2 @@
+/* © Lucraft Studio. Portfolio viewing only. All rights reserved. */
+(()=>{var o=document.querySelectorAll("[data-size]");function a(e){document.body.dataset.size=e,document.querySelector(".tools p").textContent=e==="flow"?"Selected mobile layouts":"Scroll through the design preview",o.forEach(t=>t.setAttribute("aria-pressed",String(t.dataset.size===e)))}a(matchMedia("(max-width:650px)").matches?"mobile":"desktop");o.forEach(e=>e.addEventListener("click",()=>{a(e.dataset.size),window.scrollTo({top:0,behavior:"instant"})}));})();
